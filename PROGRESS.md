@@ -159,3 +159,11 @@ Approved by Naj on 30 Nov 2026. Video not committed (too big for GitHub); render
   captions joined == narration script (37 cues, True); honest Beat 5 sentence present (True).
   Frames checked at each beat: live dashboard numbers match narration, no browser chrome, no personal
   name or email. Dashboard GET / 200 after recording; ghost-api and ghost-dashboard units active.
+
+## Demo link moved (1 Dec 2026)
+
+- Public demo link is now https://ghost-signal.streamlit.app (Streamlit Community Cloud, data snapshot
+  commit db925e3). The VPS dashboard still runs but is no longer the public link.
+- docs/m5/render.py end card (CARD) updated to the new link so future renders match.
+- The video file itself was updated separately by splicing the last 3 seconds. raw.mp4 no longer exists,
+  so no full re-render was done.

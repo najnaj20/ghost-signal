@@ -17,7 +17,7 @@ BEATS = [  # (start, end, narration read verbatim)
     (147.0, 162.0, "Ghost Signal is live now, free to try, and open source. It is honest about its limits: two days of data, and a simple keyword extractor. But the trail is real, and every signal can be checked. Thank you for watching."),
 ]
 LABELS = [(1.0, 6.0, "Ghost Signal", 96), (24.5, 34.0, "GDELT  |  arXiv  |  Hacker News", 64)]
-CARD = (162.0, END, "Live demo: http://43.156.56.188:8501/\\NCode: https://github.com/najnaj20/ghost-signal")
+CARD = (162.0, END, "Live demo: https://ghost-signal.streamlit.app\\NCode: https://github.com/najnaj20/ghost-signal")
 # zoom cuts (start, end, rect name, padding) on recorded coordinates; rects.json comes from record.py
 ZOOMS = [(57.0, 61.5, "rows", 60), (61.5, 66.0, "comps", 60), (66.0, 69.0, "cards", 80), (69.0, 77.4, "readme", 260),
          (126.5, 133.6, "product", 260)]
