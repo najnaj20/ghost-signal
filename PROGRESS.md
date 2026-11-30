@@ -136,3 +136,26 @@ weights in plain English, "Rising from the grave" label (>70), data sources, wha
 Feed tab now opens with one plain sentence explaining the site. Feed and Watchlist logic unchanged.
 Checks: tests.test_collector, tests.test_m2, tests.test_m3 print ok; Streamlit AppTest renders tabs
 Feed, Watchlist, About with no exception.
+
+## M5 demo video (30 Nov 2026)
+Approved by Naj on 30 Nov 2026. Video not committed (too big for GitHub); render scripts in docs/m5/.
+- File: /home/ubuntu/kiroween/ghost-signal-demo.mp4, captions /home/ubuntu/kiroween/ghost-signal-demo.srt,
+  YouTube title/description in /home/ubuntu/kiroween/youtube-pack.md.
+- Duration 2:45.0 (165.0 s), 1920x1080, H.264 High, 25 fps, 6.9 MB, no audio track.
+- Hero: robotics (Ghost Score 71.2, Novelty 54.9, Velocity 100.0, Corroboration 58.7, Weirdness 75.0,
+  Rising from the grave). Evidence chain 4 docs from 2 source types (forum: hackernews x2, paper: arxiv x2),
+  so the hero rule held and no Claude swap was needed.
+- Voice: none. Only Piper voice on the VPS is id_ID-news_tts-medium (Indonesian), no English voice,
+  so per the brief the video is captions-only: burned-in captions carry the full narration word for word.
+- Recorded from the live dashboard http://localhost:8501/ in fullscreen Chromium (Playwright) on Xvfb,
+  ffmpeg x11grab, drawn large cursor, Streamlit dev toolbar hidden. GitHub and arXiv tabs pre-opened.
+  674 documents / 324 entities are shown from the README Status line (the dashboard has no totals).
+  arXiv submitter line masked (personal name). Watchlist add was done live, then reset to empty.
+- Reproduce: xvfb-run -a -s "-screen 0 1920x1080x24" <venv with playwright>/python docs/m5/record.py DIR
+  then python3 docs/m5/render.py DIR /home/ubuntu/kiroween/ghost-signal-demo
+- Verification:
+  ffprobe: codec_name=h264 profile=High width=1920 height=1080 r_frame_rate=25/1 duration=165.000000
+  size=6894694 bit_rate=334288
+  captions joined == narration script (37 cues, True); honest Beat 5 sentence present (True).
+  Frames checked at each beat: live dashboard numbers match narration, no browser chrome, no personal
+  name or email. Dashboard GET / 200 after recording; ghost-api and ghost-dashboard units active.
