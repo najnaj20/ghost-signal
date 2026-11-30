@@ -116,7 +116,6 @@ with tab_watch:
             st.rerun()
 
 with tab_about:
-    st.subheader("Be obsessed and be ambitious.")
     st.markdown("""
 **What is Ghost Signal?** An early-warning dashboard that spots topics quietly starting to get attention
 across news, research papers, and tech forums, before they become obvious.
